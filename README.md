@@ -8,6 +8,7 @@ This repository holds the compiled libraries, served as a Maven repository at `h
 - [Setup](#setup)
 - [Usage](#usage)
 - [Coming from the iOS SDK](#coming-from-the-ios-sdk)
+- [Set it up with Claude or Codex](#set-it-up-with-claude-or-codex)
 - [Versions](#versions)
 
 ## Modules
@@ -138,6 +139,19 @@ The API and the events are the same. These are the differences an app has to han
 - **Hand opened links to the SDK** with `Kovalee.processDeeplink`, as shown above.
 - **No Survicate.** The iOS `KovaleeSurvey` product has no Android library.
 - **Test builds are debuggable builds.** Android has no TestFlight, so what iOS enables for TestFlight testers works in debuggable builds and on devices that made a Google Play test purchase.
+
+## Set it up with Claude or Codex
+
+The `kovalee-android-sdk-setup` skill walks a coding agent through the setup above in an app, then checks on a device that every service started. Install it once:
+
+```bash
+url=https://cotyapps.github.io/Kovalee-Android-SDK-Releases/skills/kovalee-android-sdk-setup/SKILL.md
+for dir in ~/.claude/skills ~/.codex/skills; do
+  mkdir -p "$dir/kovalee-android-sdk-setup" && curl -fsSL "$url" -o "$dir/kovalee-android-sdk-setup/SKILL.md"
+done
+```
+
+Then, in the app's folder, ask "set up the Kovalee SDK in this app". Run the command again to update the skill. The skill never invents a key: it asks for the values of `KovaleeKeys.json` and for `google-services.json`.
 
 ## Versions
 
