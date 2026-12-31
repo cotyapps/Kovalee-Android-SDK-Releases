@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-sdk",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-framework",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-sdk-0.0.2.aar",
+          "url": "kovalee-sdk-0.0.2.aar",
+          "size": 81490,
+          "sha512": "ff8645e6f717009413585de86c2cbe29843088544b29191f18255f4dbea8291fe3b303d36c14856071561e554222cb25df71c136b3fc46190c0276d46bc9f2e6",
+          "sha256": "a678854ad6c17452f87c4cd7f380c708e469eef1562e5420ee7888c4bc25ff5f",
+          "sha1": "badffb0cc1950b879e7e83fe2ddd5b57c60c51c3",
+          "md5": "7e935d204ebc1b07984d9624e6d7afd6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-play-services",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.amplitude",
+          "module": "analytics-android",
+          "version": {
+            "requires": "1.37.1"
+          }
+        },
+        {
+          "group": "com.amplitude",
+          "module": "plugin-session-replay-android",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.2.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-analytics"
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-framework",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-sdk-0.0.2.aar",
+          "url": "kovalee-sdk-0.0.2.aar",
+          "size": 81490,
+          "sha512": "ff8645e6f717009413585de86c2cbe29843088544b29191f18255f4dbea8291fe3b303d36c14856071561e554222cb25df71c136b3fc46190c0276d46bc9f2e6",
+          "sha256": "a678854ad6c17452f87c4cd7f380c708e469eef1562e5420ee7888c4bc25ff5f",
+          "sha1": "badffb0cc1950b879e7e83fe2ddd5b57c60c51c3",
+          "md5": "7e935d204ebc1b07984d9624e6d7afd6"
+        }
+      ]
+    }
+  ]
+}

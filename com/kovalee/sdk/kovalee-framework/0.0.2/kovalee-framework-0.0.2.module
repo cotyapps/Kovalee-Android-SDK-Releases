@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-framework",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-framework-0.0.2.aar",
+          "url": "kovalee-framework-0.0.2.aar",
+          "size": 175242,
+          "sha512": "8ad65fdac6b59c5fd9d5c5196926f3288d3673a2b231ccd5faa85d7df8567d48a5eb604830810dc3ee59d04f99f8fb71e892e2970b9322d37506839569addd1b",
+          "sha256": "7d51358dedeaa04f3c59dfda199ca4fba7c5c4c55793bb1ee6df8ed33a9e7f39",
+          "sha1": "81d9b5bd84cc561d0e1d802dee4a1b39040fa9ff",
+          "md5": "f0d39533cb3787c1afc2770402d33977"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-framework-0.0.2.aar",
+          "url": "kovalee-framework-0.0.2.aar",
+          "size": 175242,
+          "sha512": "8ad65fdac6b59c5fd9d5c5196926f3288d3673a2b231ccd5faa85d7df8567d48a5eb604830810dc3ee59d04f99f8fb71e892e2970b9322d37506839569addd1b",
+          "sha256": "7d51358dedeaa04f3c59dfda199ca4fba7c5c4c55793bb1ee6df8ed33a9e7f39",
+          "sha1": "81d9b5bd84cc561d0e1d802dee4a1b39040fa9ff",
+          "md5": "f0d39533cb3787c1afc2770402d33977"
+        }
+      ]
+    }
+  ]
+}

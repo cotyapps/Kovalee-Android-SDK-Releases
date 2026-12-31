@@ -1,0 +1,97 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-tiktok",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-tiktok-0.0.2.aar",
+          "url": "kovalee-tiktok-0.0.2.aar",
+          "size": 23383,
+          "sha512": "b6b4acc51e086795c8be42378b451ac78512ad08b870856bd27b3ca4345a24addfbc99e6283035be4a0583804c01a79adde0fc6ac2b62cd204c15ea4dd4d4feb",
+          "sha256": "3391f010b022ed4ca22eff99431cab178bf3b38922971d0b0c533c5112bce77e",
+          "sha1": "dfe1a9f5a14cd7dc445222286544114a353e1f65",
+          "md5": "48b227ff15054de28296dba2150c92b0"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.github.tiktok",
+          "module": "tiktok-business-android-sdk",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-tiktok-0.0.2.aar",
+          "url": "kovalee-tiktok-0.0.2.aar",
+          "size": 23383,
+          "sha512": "b6b4acc51e086795c8be42378b451ac78512ad08b870856bd27b3ca4345a24addfbc99e6283035be4a0583804c01a79adde0fc6ac2b62cd204c15ea4dd4d4feb",
+          "sha256": "3391f010b022ed4ca22eff99431cab178bf3b38922971d0b0c533c5112bce77e",
+          "sha1": "dfe1a9f5a14cd7dc445222286544114a353e1f65",
+          "md5": "48b227ff15054de28296dba2150c92b0"
+        }
+      ]
+    }
+  ]
+}

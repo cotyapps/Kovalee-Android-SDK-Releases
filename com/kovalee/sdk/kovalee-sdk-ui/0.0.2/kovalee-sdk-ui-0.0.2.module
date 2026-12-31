@@ -1,0 +1,232 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-sdk-ui",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-purchases",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-remote-config",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases-ui",
+          "version": {
+            "requires": "11.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-sdk-ui-0.0.2.aar",
+          "url": "kovalee-sdk-ui-0.0.2.aar",
+          "size": 559199,
+          "sha512": "dd71f296d982096f78219cb33945c6b86eee58941b430d1499cb56c6627a300717396980536e735cf483998225e13f37e0c650dc032e88b05627ab812c19204f",
+          "sha256": "6cf340e68dd548c974eff3c003f5b5ce1a30c8810e76c99d16368615b0c6cf0a",
+          "sha1": "2f21d315f675e59a38a9ada4b2716ce73b5a7698",
+          "md5": "6fd1e336984e2ab59eb327671637f511"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-attribution",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-play-services",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.android.billingclient",
+          "module": "billing",
+          "version": {
+            "requires": "9.1.0"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-bom",
+          "version": {
+            "requires": "35.2.0"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "com.google.firebase",
+          "module": "firebase-functions"
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.09.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-tooling-preview"
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-viewmodel-compose",
+          "version": {
+            "requires": "2.11.0"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-purchases",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-remote-config",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases-ui",
+          "version": {
+            "requires": "11.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-sdk-ui-0.0.2.aar",
+          "url": "kovalee-sdk-ui-0.0.2.aar",
+          "size": 559199,
+          "sha512": "dd71f296d982096f78219cb33945c6b86eee58941b430d1499cb56c6627a300717396980536e735cf483998225e13f37e0c650dc032e88b05627ab812c19204f",
+          "sha256": "6cf340e68dd548c974eff3c003f5b5ce1a30c8810e76c99d16368615b0c6cf0a",
+          "sha1": "2f21d315f675e59a38a9ada4b2716ce73b5a7698",
+          "md5": "6fd1e336984e2ab59eb327671637f511"
+        }
+      ]
+    }
+  ]
+}

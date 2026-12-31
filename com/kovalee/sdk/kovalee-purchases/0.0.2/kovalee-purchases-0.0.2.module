@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-purchases",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-remote-config",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases",
+          "version": {
+            "requires": "11.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-purchases-0.0.2.aar",
+          "url": "kovalee-purchases-0.0.2.aar",
+          "size": 146396,
+          "sha512": "b25327e597acb4adbc867b0bb7ae13e728cc86583ad356769ecfec3cbb3e5fe7c5f2b1157b0fa256517422f6c605ae0f2cc79c5841e3e4e44432f6f449589004",
+          "sha256": "98be7c7316d4e7129b587dea0e86635c07933596542d02c1e0b0924d8a3b0c7c",
+          "sha1": "2ca38c348fbaaa2d05a5fd9ab0d83970c47360f9",
+          "md5": "ca2f71d527fd8f9b0b0b47526b4ede75"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-remote-config",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "com.revenuecat.purchases",
+          "module": "purchases",
+          "version": {
+            "requires": "11.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-purchases-0.0.2.aar",
+          "url": "kovalee-purchases-0.0.2.aar",
+          "size": 146396,
+          "sha512": "b25327e597acb4adbc867b0bb7ae13e728cc86583ad356769ecfec3cbb3e5fe7c5f2b1157b0fa256517422f6c605ae0f2cc79c5841e3e4e44432f6f449589004",
+          "sha256": "98be7c7316d4e7129b587dea0e86635c07933596542d02c1e0b0924d8a3b0c7c",
+          "sha1": "2ca38c348fbaaa2d05a5fd9ab0d83970c47360f9",
+          "md5": "ca2f71d527fd8f9b0b0b47526b4ede75"
+        }
+      ]
+    }
+  ]
+}

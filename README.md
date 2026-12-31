@@ -24,12 +24,12 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("com.kovalee.sdk:kovalee-sdk:0.0.1")
-    implementation("com.kovalee.sdk:kovalee-remote-config:0.0.1")
-    implementation("com.kovalee.sdk:kovalee-purchases:0.0.1")
-    implementation("com.kovalee.sdk:kovalee-attribution:0.0.1")
-    implementation("com.kovalee.sdk:kovalee-tiktok:0.0.1") // optional
-    implementation("com.kovalee.sdk:kovalee-sdk-ui:0.0.1") // optional, Jetpack Compose screens
+    implementation("com.kovalee.sdk:kovalee-sdk:0.0.2")
+    implementation("com.kovalee.sdk:kovalee-remote-config:0.0.2")
+    implementation("com.kovalee.sdk:kovalee-purchases:0.0.2")
+    implementation("com.kovalee.sdk:kovalee-attribution:0.0.2")
+    implementation("com.kovalee.sdk:kovalee-tiktok:0.0.2") // optional
+    implementation("com.kovalee.sdk:kovalee-sdk-ui:0.0.2") // optional, Jetpack Compose screens
 }
 ```
 

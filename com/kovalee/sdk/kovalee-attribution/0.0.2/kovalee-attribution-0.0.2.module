@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kovalee.sdk",
+    "module": "kovalee-attribution",
+    "version": "0.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-attribution-0.0.2.aar",
+          "url": "kovalee-attribution-0.0.2.aar",
+          "size": 10971,
+          "sha512": "e7a027cfc4fb215567d24147bd8b937f17f5e9b2f17e1f76a74464437529b7c2cbe63be1062229ee2052c08b5e232e17c1157c829e29503b679b0b2833e3f2dd",
+          "sha256": "f198624e6eed02c2a6f33ebf1ed3be502ee1b110d8bb11e14bcc0e576e76b0cb",
+          "sha1": "057c3f6142f14249fe609ebcbcca57b34945c46e",
+          "md5": "d1bc154505dbd1b9ba5b582b1611b33c"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.adjust.sdk",
+          "module": "adjust-android",
+          "version": {
+            "requires": "5.8.1"
+          }
+        },
+        {
+          "group": "com.android.installreferrer",
+          "module": "installreferrer",
+          "version": {
+            "requires": "2.2"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads-identifier",
+          "version": {
+            "requires": "18.3.0"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-appset",
+          "version": {
+            "requires": "16.1.0"
+          }
+        },
+        {
+          "group": "com.kovalee.sdk",
+          "module": "kovalee-sdk",
+          "version": {
+            "requires": "0.0.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kovalee-attribution-0.0.2.aar",
+          "url": "kovalee-attribution-0.0.2.aar",
+          "size": 10971,
+          "sha512": "e7a027cfc4fb215567d24147bd8b937f17f5e9b2f17e1f76a74464437529b7c2cbe63be1062229ee2052c08b5e232e17c1157c829e29503b679b0b2833e3f2dd",
+          "sha256": "f198624e6eed02c2a6f33ebf1ed3be502ee1b110d8bb11e14bcc0e576e76b0cb",
+          "sha1": "057c3f6142f14249fe609ebcbcca57b34945c46e",
+          "md5": "d1bc154505dbd1b9ba5b582b1611b33c"
+        }
+      ]
+    }
+  ]
+}
